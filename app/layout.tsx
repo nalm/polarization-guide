@@ -1,3 +1,4 @@
+import Script from "next/script";
 import type { Metadata } from "next";
 import "katex/dist/katex.min.css";
 import "./globals.css";
@@ -13,7 +14,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="ko">
-      <body>{children}</body>
+      <body>{children}<Script src="/public-project-analytics.js" strategy="lazyOnload" /></body>
     </html>
   );
 }
